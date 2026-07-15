@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**levu-811/levu-811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Vu**, a Backend .NET Developer from Vietnam.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Nearly 3 years of experience developing HRM SaaS and business applications.
+- 🌱 Currently learning Git, GitHub, and AI-assisted development.
+- 💻 Interested in Backend Development, RESTful APIs, Database Design, and System Architecture.
+
+## 🛠 Tech Stack
+
+- ASP.NET MVC
+- ASP.NET Core
+- C#
+- SQL Server
+- Entity Framework
+- React
+- JavaScript
+- Git
